@@ -6,6 +6,11 @@ layout: default
 Here's Some of the Junk I've Made
 =================================
 
+[Sling & Cling](https://kastner.github.io/sling-and-cling/)
+-----------------------------------------------------------
+
+Fling a sticky ball down a very long hill and roll up the world. A game for your phone.
+
 Spell With Flickr
 -----------------
 
